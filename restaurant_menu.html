@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Thistle & Nettle</title>
+    <style>
+        body {
+            font-family: garamond, serif;
+            margin: 20px;
+            padding: 0;
+            background-color: #f9f9f9;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 40px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin: 10px 0;
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-top: 40px;
+        }
+
+        h3 {
+            font-size: 1.5em;
+            margin-top: 20px;
+        }
+
+        article {
+            margin-bottom: 40px;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+    </style>
+
+</head>
+
+<header>
+    <figure style="margin:0;display:inline;">
+        <img width="150" src="https://i.pinimg.com/1200x/67/b4/ec/67b4ec7911149c264826c02a1dade58e.jpg"
+            alt="Thistle and Nettle Logo" />
+        <h1>Thistle & Nettle</h1>
+        <nav>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#order-form">Order Form</a></li>
+            </ul>
+        </nav>
+</header>
+<main>
+    <section>
+        <h2>Menu</h2>
+        <article>
+            <img width="300" src="https://i.pinimg.com/1200x/2b/a2/a3/2ba2a3397003187024da0fa8538bb16b.jpg"
+                alt="Rhubarb crumble, creme anglaise" />
+            <h3>Rhubarb crumble, creme anglaise <i>£8.5</i></h3>
+            <p>A traditional British dessert made with tart rhubarb, sweet crumble topping, and a rich vanilla custard
+                sauce.</p>
+            <div style="border-bottom: 1px solid #ccc;"></div>
+        </article>
+        <article>
+            <img width="300" src="https://i.pinimg.com/1200x/06/c7/5a/06c75a9bd21089fc2d58c83666268beb.jpg"
+                alt="Raspberry ripple cheesecake, white chocolate" />
+            <h3>Raspberry ripple cheesecake, white chocolate <i>£8</i></h3>
+            <p>Creamy vanilla cheesecake marbled with sharp raspberry sauce, finished with smooth, sweet white
+                chocolate.</p>
+            <div style="border-bottom: 1px solid #ccc;"></div>
+        </article>
+        <article>
+            <img width="300" src="https://i.pinimg.com/1200x/9c/49/eb/9c49ebf39e953eba2ba61742b361d1cf.jpg"
+                alt="Isle of Arran traditional ice cream" />
+            <h3>Isle of Arran traditional ice cream <i>£6.5</i></h3>
+            <p>Rich, creamy, and classic, made with real dairy for a smooth, nostalgic finish.</p>
+            <div style="border-bottom: 1px solid #ccc;"></div>
+        </article>
+
+        <h2>Order Form</h2>
+        <form id="order-form">
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="0" max="10" required />
+            <br />
+            <label for="choice">Select Choice:</label>
+            <input type="radio" name="option"> Dairy
+            <input type="radio" name="option"> Vegan
+            </br><br>
+            <input type="checkbox"> Rhubarb crumble, creme anglaise £8.5<br>
+            <input type="checkbox"> Raspberry ripple cheesecake, white chocolate £8<br>
+            <input type="checkbox"> Isle of Arran traditional ice cream £6.5<br>
+            <br><br>
+            <label for="special-requests">Special Requests:</label><br>
+            <textarea id="special-requests" rows="10" cols="40"></textarea>
+            <input type="submit" value="Go To Checkout">
+        </form>
+    </section>
+</main>
+<footer>
+    <p>Made with love by @nightshadevex</p>
+
+
+</footer>
+
+
+</html>
